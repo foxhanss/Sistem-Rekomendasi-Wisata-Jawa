@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+@source "../**/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.ts";
+@source "../**/*.vue";
+@source "../../storage/framework/views/*.php";

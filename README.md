@@ -1,59 +1,149 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🌏 Sistem Rekomendasi Pemilihan Destinasi Wisata di Pulau Jawa
+
+Aplikasi berbasis web yang dikembangkan untuk membantu pengguna menemukan dan memilih destinasi wisata di Pulau Jawa berdasarkan kriteria atau preferensi yang diinginkan.
+
+## 📖 Tentang Project
+
+**Sistem Rekomendasi Pemilihan Destinasi Wisata di Pulau Jawa** merupakan aplikasi berbasis web yang bertujuan memberikan kemudahan kepada pengguna dalam mencari informasi dan menentukan destinasi wisata yang sesuai dengan kebutuhan mereka.
+
+Aplikasi ini dikembangkan menggunakan **PHP dengan framework Laravel** serta **MySQL** sebagai sistem pengelolaan basis data. Melalui aplikasi ini, pengguna dapat mencari informasi destinasi wisata dan memperoleh rekomendasi berdasarkan kriteria yang tersedia.
+
+Project ini merupakan salah satu project akademik yang dikerjakan secara berkelompok sebagai penerapan ilmu pemrograman web dan pengelolaan basis data.
+
+## ✨ Fitur Utama
+
+- **Pencarian Destinasi Wisata**  
+  Memudahkan pengguna dalam mencari destinasi wisata di wilayah Pulau Jawa.
+
+- **Rekomendasi Destinasi Wisata**  
+  Membantu pengguna menemukan pilihan destinasi berdasarkan kriteria atau preferensi yang tersedia.
+
+- **Informasi Destinasi Wisata**  
+  Menampilkan informasi mengenai destinasi wisata yang tersedia dalam sistem.
+
+- **Pengelolaan Data Destinasi**  
+  Mendukung pengelolaan data destinasi wisata agar informasi di dalam sistem dapat diperbarui.
+
+## 🛠️ Teknologi yang Digunakan
+
+| Teknologi | Keterangan |
+|---|---|
+| PHP | Bahasa pemrograman backend |
+| Laravel | Framework pengembangan aplikasi web |
+| MySQL | Sistem manajemen basis data |
+| HTML | Struktur halaman web |
+| CSS | Pengaturan tampilan halaman web |
+
+## 📂 Struktur Project
+
+```text
+sistem-rekomendasi-wisata/
+├── app/
+├── bootstrap/
+├── config/
+├── database/
+├── public/
+├── resources/
+├── routes/
+├── storage/
+├── tests/
+├── vendor/
+├── .env.example
+├── artisan
+├── composer.json
+└── README.md
+```
+
+*Struktur di atas merupakan gambaran umum struktur project Laravel.*
+
+## ⚙️ Instalasi dan Menjalankan Project
+
+Ikuti langkah-langkah berikut untuk menjalankan aplikasi di lingkungan lokal.
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/USERNAME/sistem-rekomendasi-wisata.git
+```
+
+### 2. Masuk ke Direktori Project
+
+```bash
+cd sistem-rekomendasi-wisata
+```
+
+### 3. Install Dependency
+
+```bash
+composer install
+```
+
+### 4. Konfigurasi Environment
+
+Salin file `.env.example` menjadi `.env`, kemudian sesuaikan konfigurasi database.
+
+```bash
+cp .env.example .env
+```
+
+Sesuaikan bagian database pada file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=nama_database
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 5. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Migrasi Database
+
+```bash
+php artisan migrate
+```
+
+Jika project menggunakan file SQL atau seeder khusus, sesuaikan proses impor database dengan konfigurasi project.
+
+### 7. Jalankan Aplikasi
+
+```bash
+php artisan serve
+```
+
+Buka aplikasi melalui browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 🎯 Tujuan Pengembangan
+
+Project ini dikembangkan untuk:
+
+- Mempermudah pengguna dalam mencari destinasi wisata di Pulau Jawa.
+- Menyediakan informasi destinasi wisata dalam satu sistem.
+- Membantu proses pemilihan destinasi berdasarkan preferensi pengguna.
+- Menerapkan kemampuan pengembangan aplikasi web menggunakan Laravel dan MySQL.
+
+## 👨‍💻 Kontributor
+
+Project ini dikembangkan secara berkelompok sebagai bagian dari project akademik perkuliahan.
+
+**Developer:** Farhan Firmansyah
+
+## 📌 Catatan
+
+Project ini dibuat untuk keperluan pembelajaran dan pengembangan kemampuan di bidang web development, khususnya dalam penggunaan PHP, Laravel, dan MySQL.
+
+---
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  ⭐ Terima kasih telah mengunjungi repository ini!
 </p>
-
-## About Laravel
-
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
-
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
